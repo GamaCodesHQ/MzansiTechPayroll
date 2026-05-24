@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PayrollLogic/PayrollLogic.csproj" />
+  <Project Path="PayrollTests/PayrollTests.csproj" />
+  <Project Path="PayrollWinForms/PayrollWinForms.csproj" />
+</Solution>
